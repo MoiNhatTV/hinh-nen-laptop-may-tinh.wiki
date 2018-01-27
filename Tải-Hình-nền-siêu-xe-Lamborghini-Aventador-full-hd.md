@@ -1,3 +1,7 @@
+Bài viết sẽ chia thành 2 phần
+Phần 1 là hướng dẫn thay đổi hình nền
+Phần 2 là hình nền  siêu xe Lamborghini Aventador full hd
+Hướng dẫn thay đổi hình nền laptop máy tính từ A Z
 Hình nền là gì ?
 Hình nền là hình ảnh mà ta thấy khi bật máy tính lên ,thông thường nó là mặc định của Microsoft.Nếu bạn sử dụng window XP thì nó là hình ảnh vườn nho ,win 7 thì là biểu tượng win 7 .vv..,bạn có thể xem hình minh họa bên dưới
 ![](http://farm5.staticflickr.com/4532/38104419324_374f6a7138_o.png)
