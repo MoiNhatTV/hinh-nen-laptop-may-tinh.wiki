@@ -9,7 +9,7 @@ Bây giờ ,nếu bạn thấy chán với những hình ảnh mặc đinh này 
 
 **1.Tải hình nền laptop máy tính về máy**
 Việc đầu tiên là bạn phải tìm kiếm những hình nền đẹp nhất để làm wallpaper ,có rất nhiều trang web hỗ trợ lấy hình nền đẹp như picwall,wallpaercave,hdwallpaper ,[download.net.vn](http://download.net.vn) vv..
-Nếu bạn lười tìm kiếm và save từng ảnh về thì bạn có thể xem bài viết [hình nền laptop](http://download.net.vn/forum/threads/h%C3%ACnh-n%E1%BB%81n-laptop-m%C3%A1y-t%C3%ADnh-wallpaper-%C4%91%E1%BA%B9p-cho-laptop.922/)này ,ở bài viết này mình đã tổng hợp full gần 40 hình nền mọi chủ đề ,và tât nhiên chất lượng ảnh full HD chất lượng cao rồi.Trong bài viết có link download ở cuối bài ,bạn chỉ cần 1 lick là có thể tải full cả bộ ảnh về máy tính
+Nếu bạn lười tìm kiếm và save từng ảnh về thì bạn có thể xem bài viết [từ đây](http://download.net.vn/forum/threads/h%C3%ACnh-n%E1%BB%81n-laptop-m%C3%A1y-t%C3%ADnh-wallpaper-%C4%91%E1%BA%B9p-cho-laptop.922/)này ,ở bài viết này mình đã tổng hợp full gần 40 hình nền mọi chủ đề ,và tât nhiên chất lượng ảnh full HD chất lượng cao rồi.Trong bài viết có link download ở cuối bài ,bạn chỉ cần 1 lick là có thể tải full cả bộ ảnh về máy tính
 Vậy là đã có ảnh làm hình nền rồi
 
 **2.Một số thuật ngữ trong hình nền bạn lên biết**
