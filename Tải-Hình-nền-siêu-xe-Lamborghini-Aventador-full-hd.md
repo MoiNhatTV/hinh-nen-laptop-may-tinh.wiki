@@ -4,11 +4,11 @@ Phần 2 là hình nền  siêu xe Lamborghini Aventador full hd
 Hướng dẫn thay đổi hình nền laptop máy tính từ A Z
 Hình nền là gì ?
 Hình nền là hình ảnh mà ta thấy khi bật máy tính lên ,thông thường nó là mặc định của Microsoft.Nếu bạn sử dụng window XP thì nó là hình ảnh vườn nho ,win 7 thì là biểu tượng win 7 .vv..,bạn có thể xem hình minh họa bên dưới
-![](http://farm5.staticflickr.com/4532/38104419324_374f6a7138_o.png)
+![](https://2.bp.blogspot.com/-ykm5pKL4snY/Vu2Tya01faI/AAAAAAAAAPk/km132OPccQwRIlh4m9ap1nk938ehpuh2Q/s640/window.jpg)
 Bây giờ ,nếu bạn thấy chán với những hình ảnh mặc đinh này ,bạn muốn có những hình nền đẹp tươi mới hơn ,với nhiều chủ đề khác nhau vv..thì phải thay đổi hình nền đó.
 
 **1.Tải hình nền laptop máy tính về máy**
-Việc đầu tiên là bạn phải tìm kiếm những hình nền đẹp nhất để làm wallpaper ,có rất nhiều trang web hỗ trợ lấy hình nền đẹp như picwall,wallpaercave,hdwallpaper ,[download.net.vn](http://download.net.vn) vv..
+Việc đầu tiên là bạn phải tìm kiếm những hình nền đẹp nhất để làm wallpaper ,có rất nhiều trang web hỗ trợ lấy hình nền đẹp như picwall,wallpaercave,hdwallpaper ,[tại đây](http://www.moinhat.biz/2018/04/hinh-nen-laptophinh-nen-may-tinh-2018.html) vv..
 Nếu bạn lười tìm kiếm và save từng ảnh về thì bạn có thể xem bài viết [từ đây](http://download.net.vn/forum/threads/h%C3%ACnh-n%E1%BB%81n-laptop-m%C3%A1y-t%C3%ADnh-wallpaper-%C4%91%E1%BA%B9p-cho-laptop.922/)này ,ở bài viết này mình đã tổng hợp full gần 40 hình nền mọi chủ đề ,và tât nhiên chất lượng ảnh full HD chất lượng cao rồi.Trong bài viết có link download ở cuối bài ,bạn chỉ cần 1 lick là có thể tải full cả bộ ảnh về máy tính
 Vậy là đã có ảnh làm hình nền rồi
 
