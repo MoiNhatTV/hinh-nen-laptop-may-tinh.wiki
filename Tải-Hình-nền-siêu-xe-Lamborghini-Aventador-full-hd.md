@@ -26,3 +26,4 @@ Trong cửa số mở ra ,chọn browse và tìm đến đường dẫn bộ ả
 Chọn nhiều hình bạn muốn thay đổi làm hình nền
 Điền thời gian tại mục Change Picture Every , là số thời gian ảnh thay đổi tự động
 Cuối cùng save lại là OK
+xem thêm bộ này [tại đây](https://bitbucket.org/snippets/xcoder789/Ee6kzB/snippethinhnendeptxt)
