@@ -9,7 +9,7 @@ Bây giờ ,nếu bạn thấy chán với những hình ảnh mặc đinh này 
 
 **1.Tải hình nền laptop máy tính về máy**
 Việc đầu tiên là bạn phải tìm kiếm những hình nền đẹp nhất để làm wallpaper ,có rất nhiều trang web hỗ trợ lấy hình nền đẹp như picwall,wallpaercave,hdwallpaper ,[tại đây](http://www.moinhat.biz/2018/04/hinh-nen-laptophinh-nen-may-tinh-2018.html) vv..
-Nếu bạn lười tìm kiếm và save từng ảnh về thì bạn có thể xem bài viết [từ đây](http://www.apsense.com/article/hnh-nn-p-nht-dnh-cho-my-tnh.html)này ,ở bài viết này mình đã tổng hợp full gần 40 hình nền mọi chủ đề ,và tât nhiên chất lượng ảnh full HD chất lượng cao rồi.Trong bài viết có link download ở cuối bài ,bạn chỉ cần 1 lick là có thể tải full cả bộ ảnh về máy tính
+Nếu bạn lười tìm kiếm và save từng ảnh về thì bạn có thể xem bài viết [từ đây]này ,ở bài viết này mình đã tổng hợp full gần 40 hình nền mọi chủ đề ,và tât nhiên chất lượng ảnh full HD chất lượng cao rồi.Trong bài viết có link download ở cuối bài ,bạn chỉ cần 1 lick là có thể tải full cả bộ ảnh về máy tính
 Vậy là đã có ảnh làm hình nền rồi
 
 **2.Một số thuật ngữ trong hình nền bạn lên biết**
@@ -26,4 +26,3 @@ Trong cửa số mở ra ,chọn browse và tìm đến đường dẫn bộ ả
 Chọn nhiều hình bạn muốn thay đổi làm hình nền
 Điền thời gian tại mục Change Picture Every , là số thời gian ảnh thay đổi tự động
 Cuối cùng save lại là OK
-xem thêm bộ này [tại đây](https://bitbucket.org/snippets/xcoder789/Ee6kzB/snippethinhnendeptxt)
