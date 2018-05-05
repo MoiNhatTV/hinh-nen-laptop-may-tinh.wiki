@@ -8,7 +8,7 @@ Hình nền là hình ảnh mà ta thấy khi bật máy tính lên ,thông thư
 Bây giờ ,nếu bạn thấy chán với những hình ảnh mặc đinh này ,bạn muốn có những hình nền đẹp tươi mới hơn ,với nhiều chủ đề khác nhau vv..thì phải thay đổi hình nền đó.
 
 **1.Tải hình nền laptop máy tính về máy**
-Việc đầu tiên là bạn phải tìm kiếm những hình nền đẹp nhất để làm wallpaper ,có rất nhiều trang web hỗ trợ lấy hình nền đẹp như picwall,wallpaercave,hdwallpaper ,[tại đây](http://www.moinhat.biz/2018/04/hinh-nen-laptophinh-nen-may-tinh-2018.html) vv..
+Việc đầu tiên là bạn phải tìm kiếm những hình nền đẹp nhất để làm wallpaper ,có rất nhiều trang web hỗ trợ lấy hình nền đẹp như picwall,wallpaercave,hdwallpaper ,[tại đây](https://www.pinterest.com/vetinhblog/h%C3%ACnh-n%E1%BB%81n-powerpoint-h%C3%ACnh-n%E1%BB%81n-powerpoint-2010-d%E1%BB%85-th/) vv..
 Nếu bạn lười tìm kiếm và save từng ảnh về thì bạn có thể xem bài viết [từ đây]này ,ở bài viết này mình đã tổng hợp full gần 40 hình nền mọi chủ đề ,và tât nhiên chất lượng ảnh full HD chất lượng cao rồi.Trong bài viết có link download ở cuối bài ,bạn chỉ cần 1 lick là có thể tải full cả bộ ảnh về máy tính
 Vậy là đã có ảnh làm hình nền rồi
 
