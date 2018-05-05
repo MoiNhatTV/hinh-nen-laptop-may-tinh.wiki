@@ -1,3 +1,4 @@
+xem thêm bộ hình nền màu đen [https://tinhte.vn/threads/tai-hinh-nen-mau-den-full-hd.2735770/](tinhte.vn)
 Bài viết sẽ chia thành 2 phần
 Phần 1 là hướng dẫn thay đổi hình nền
 Phần 2 là hình nền  siêu xe Lamborghini Aventador full hd
