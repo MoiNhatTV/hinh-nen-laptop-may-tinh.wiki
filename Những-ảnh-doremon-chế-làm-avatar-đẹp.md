@@ -6,7 +6,7 @@ Các trang còn cung cấp nhiều ảnh chế theo nhiều phong cách khác nh
 không chỉ là ảnh chế về doremon .hiện nay thì phong trào ảnh chế đã quá 
 phổ biến và đa dạng rồi.Đã tạo thành trào lưu mạnh mẽ.
 
-Trong phần này mình giới thiệu các bạn bộ ảnh chế [https://www.moinhat.tv/2018/06/hinh-anh-che-doremon-lam-avatar.html](https://www.moinhat.tv/2018/06/hinh-anh-che-doremon-lam-avatar.html)
+Trong phần này mình giới thiệu các bạn bộ ảnh chế 
 Với nhiều ảnh mà mình tuyển chọn tổng hợp từ nhiều nguồn bao gồm những ảnh mà bạn sẽ phải cười
 vỡ bụng khi xem đó.Còn nhiều ảnh cũng có thể dùng làm avatar nữa
 Bạn lên xem qua về những ảnh đó.Rồi có thể tham khảo cho mình những ý tường
