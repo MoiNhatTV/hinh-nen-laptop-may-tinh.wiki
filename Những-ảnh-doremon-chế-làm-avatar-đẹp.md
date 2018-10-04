@@ -1,4 +1,5 @@
 Bạn chắc hẳn đã biết về những ảnh đẹp nhất về doremon chế phải không nào
+[http://www.moinhat.tv/2018/09/hinh-nen-kaito-kid-1412-sieu-ao-chich.html](http://www.moinhat.tv/2018/09/hinh-nen-kaito-kid-1412-sieu-ao-chich.html)
 Phong trào doremon chế phát triển mạnh mẽ trong khoảng vài năm trước .Đầu tiên 
 nó được chế mạnh mẽ trên các fanpage facebook.Sau đó dần dần các trang web ảnh chế
 cũng ngày càng phát triển và ra đời .Như các trang hài ,xem vv.
@@ -12,3 +13,4 @@ vỡ bụng khi xem đó.Còn nhiều ảnh cũng có thể dùng làm avatar n�
 Bạn lên xem qua về những ảnh đó.Rồi có thể tham khảo cho mình những ý tường
 chế truyện vui theo phong cách của riền mình nhé.
 Chúc bạn như ý.
+[https://sta.sh/01auqd0y9o9v](https://sta.sh/01auqd0y9o9v)
